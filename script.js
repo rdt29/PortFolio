@@ -1,468 +1,305 @@
-// Projects Data - Easy to update!
-
-const ROOM_MATIK = "RoomMatik (Spain)";
+// ===== EDIT THIS DATA =====
+// Dates use "YYYY-MM". end: null means ongoing. isCurrent: true shows the "Current" tag
+// and moves the company to the top. TODO: confirm the Vagaro start / Bigscal end dates.
 const CHENIERE = "Cheniere Energy (US)";
-const BEFREE = "BeFree";
-const GIFTCITY = "Gujarat International Finance Tec-City (GIFT City)";
-const projectsData = [
+const ROOMMATIK = "RoomMatik (Spain)";
+const companies = [
   {
-    title: "Cheniere Capacity Loss Evaluation and Reporting",
-    client: CHENIERE,
-    type: "Offshore Development",
-    startDate: "September 2025",
-    endDate: "Present",
-    technologies: [".NET Core", "MySQL", "PI System", "Denodo", "Maximo"],
-    description:
-      "Analytics application built on .NET Core and SQL Server for a Fortune 500 energy company, integrating PI, Denodo, and Maximo to track capacity loss and performance across facilities.",
-    achievements: [
-      "Designed and built a .NET Core backend that connects smoothly with PI, Denodo, and Maximo systems.",
-      "Created a pipeline that pulls data from different sources and transforms it into a consistent, usable format.",
-      "Developed calculation logic to track capacity loss, achievement percentages, and efficiency metrics across facilities and production trains.",
-      "Gave business users clear, near real-time visibility into how operations are performing.",
-      "Optimized SQL queries and backend processes to handle large volumes of historical data without performance issues.",
-      "Delivered a reporting solution that makes it easy for users to evaluate losses and achievements across different operational areas.",
+    id: "vagaro",
+    name: "Vagaro Inc",
+    title: "Full Stack Software Engineer",
+    start: "2026-10",
+    end: null,
+    isCurrent: true,
+    location: "Ahmedabad Gujarat, India",
+    highlights: [
+      "Developing and maintaining scalable .NET APIs for Vagaro Pro, an appointment booking and business management platform.",
+      "Working across backend services and React-based frontend modules to deliver new features and improve application functionality.",
+      "Managing API development, integrations, bug fixes, and enhancements across core business workflows.",
+      "Contributing to key modules including Customer Management, Calendar, Online & In-House Booking, Login, MySite, and My Account.",
+      "Working on business features such as Vagaro Connect, Vera Agents, and Fill My Books settings and daily deal management.",
     ],
   },
   {
-    title: "Custom Identity Provider (SSO Solution)",
-    client: BEFREE,
-    type: "Enterprise Authentication",
-    startDate: "June 2025",
-    endDate: "September 2025",
-    technologies: [
-      ".NET Core",
-      "React.js",
-      "OAuth 2.0",
-      "SAML",
-      "OpenID Connect",
-    ],
-    description:
-      "Architected and developed a comprehensive Single Sign-On (SSO) identity provider solution, comparable to enterprise solutions.",
-    achievements: [
-      "Full-Stack Development: Built complete SSO solution with React.js frontend and .NET Core backend",
-      "Protocol Implementation: Implemented industry-standard authentication protocols (SAML, OAuth 2.0, OpenID Connect)",
-      "Multi-Tenant Architecture: Designed scalable system supporting multiple organizations with isolated data",
-      "Two-Factor Authentication: Integrated configurable 2FA system within SSO workflow",
-      "Security Framework: Implemented comprehensive security measures including token-based authentication and encryption",
-    ],
-  },
-  {
-    title: "Kiosk Management & Auto-Update System",
-    client: ROOM_MATIK,
-    type: "Offshore Development",
-    startDate: "March 2025",
-    endDate: "June 2025",
-    technologies: [".NET WinForms", "Desktop Application"],
-    description:
-      "Created an innovative desktop application ecosystem for managing and updating distributed kiosk machines across multiple deployment environments.",
-    achievements: [
-      "Multi-Platform Support: Developed desktop updater supporting three deployment types (IIS, Node.js, executables)",
-      "Automated Deployment: Engineered intelligent update system reducing manual intervention by 95%",
-      "Version Management: Built comprehensive admin portal for centralized control over distributed kiosk network",
-      "Error Handling: Developed robust rollback mechanisms ensuring 99.9% update success rate",
-    ],
-  },
-  {
-    title: "Traveler Registration Form Management System",
-    client: ROOM_MATIK,
-    type: "Offshore Development",
-    startDate: "January 2025",
-    endDate: "March 2025",
-    technologies: [".NET Core Web API"],
-    description:
-      "Developed a comprehensive web service API to automate Spain's legal compliance requirements for traveler registration forms in hospitality and car rental industries.",
-    achievements: [
-      "Legal Compliance Automation: Built robust API system automating real-time traveler registration form generation and transmission",
-      "Real-Time Processing: Implemented event-driven architecture handling reservation, cancellation, and check-in events",
-      "Digital Document Management: Developed secure PDF generation and digital signing workflow",
-      "Data Retention System: Architected secure storage solution maintaining signed forms for the legally required 3-year period",
-      "Scalable Architecture: Designed system to handle high-volume concurrent requests from multiple establishments",
-    ],
-  },
-  {
-    title: "Contract Management System",
-    client: CHENIERE,
-    type: "Offshore Development",
-    startDate: "June 2024",
-    endDate: "January 2025",
-    technologies: [".NET Framework 4.5.1", ".NET Core 8", "Azure DevOps"],
-    description:
-      "Architected and developed a comprehensive contract management system for a Fortune 500 energy company, managing multi-million dollar cargo contracts and commodity-based agreements.",
-    achievements: [
-      "Dual Contract Management: Architected system to handle both third-party integrated contracts and native system-based contracts",
-      "Third-Party Integration: Implemented seamless data synchronization with external cargo tracking systems, reducing manual data entry by 80%",
-      "Automated Notification System: Developed intelligent reminder system improving adherence by 90%",
-      "Legacy Migration: Successfully migrated from .NET Framework 4.5.1 to .NET Core 8, improving performance by 50%",
-      "DevOps Implementation: Established Azure DevOps CI/CD pipelines reducing deployment time from hours to minutes",
-    ],
-  },
-  {
-    title: "GIFTCity Power Management System",
-    client: GIFTCITY,
-    type: "Government Project",
-    startDate: "June 2023",
-    endDate: "June 2024",
-    technologies: [".NET Core", "MySQL", "Payment Gateway", "SMS Integration"],
-    description:
-      "Developed a comprehensive power management system for India's premier financial hub, streamlining electricity services for businesses and residents.",
-    achievements: [
-      "Service Consolidation: Unified multiple microservices into a single comprehensive API",
-      "Document Management: Engineered multi-document submission capability reducing processing time by 40%",
-      "Billing Automation: Built end-to-end automated billing module with email and SMS notifications",
-      "Payment Integration: Integrated secure payment gateway increasing collection efficiency by 35%",
-      "Role-Based Access Control: Implemented sophisticated authentication system for multiple user hierarchies",
-      "Automated Document Generation: Developed automated PDF generation system for technical sanctions, monthly bills and demand estimates, eliminating manual processes and ensuring accuracy ",
+    id: "bigscal",
+    name: "Bigscal Technologies Pvt. Ltd.",
+    title: "Software Engineer",
+    start: "2023-01",
+    end: "2026-10",
+    isCurrent: false,
+    location: "India",
+    highlights: [
+      "Built scalable .NET Core APIs for international clients, following SOLID principles and clean coding practices.",
+      "Integrated Azure Functions, Azure SQL Database, Service Bus and Storage.",
+      "Implemented authentication and authorization to protect sensitive data.",
+      "Designed and tuned MS SQL and MySQL databases for integrity and availability.",
+      "Mentored junior developers and ran knowledge-sharing sessions.",
     ],
   },
 ];
 
-const prefersReducedMotion = window.matchMedia(
-  "(prefers-reduced-motion: reduce)",
-).matches;
-const prefersMobilePerformance = window.matchMedia(
-  "(max-width: 768px), (pointer: coarse)",
-).matches;
+const projects = [
+  {
+    company: "vagaro",
+    title: "Vagaro Pro – Salon & Business Management Platform",
+    client: "Vagaro",
+    type: "Product Development",
+    start: "2026-10",
+    end: null,
+    tech: [".NET", "C#", "React", "REST APIs", "SQL Server"],
+    description:
+      "A comprehensive business management platform for salons, spas, and wellness professionals, providing appointment scheduling, online booking, customer management, calendar operations, and business automation.",
+    achievements: [
+      "Developing and maintaining backend APIs using .NET to support core product functionality.",
+      "Working on customer management, appointment scheduling, and online and in-house booking workflows.",
+      "Contributing to React-based frontend modules and integrating them with backend APIs.",
+      "Enhancing calendar management, authentication, and customer-facing application features.",
+      "Implementing new requirements, resolving application issues, and improving existing product functionality.",
+    ],
+  },
+  {
+    company: "bigscal",
+    title: "Cheniere Capacity Loss Evaluation and Reporting",
+    client: CHENIERE,
+    type: "Offshore development",
+    start: "2025-09",
+    end: "2026-10",
+    tech: [".NET Core", "MySQL", "PI System", "Denodo", "Maximo"],
+    description:
+      "Analytics application for a Fortune 500 energy company that integrates PI, Denodo and Maximo to track capacity loss and performance across facilities.",
+    achievements: [
+      "Built a .NET Core backend that connects PI, Denodo and Maximo.",
+      "Created a data pipeline that turns multi-source data into one consistent format.",
+      "Developed calculations for capacity loss, achievement percentages and efficiency across facilities and production trains.",
+      "Gave business users near real-time visibility into operations.",
+      "Optimized SQL queries to handle large volumes of historical data.",
+    ],
+  },
+  {
+    company: "bigscal",
+    title: "Custom Identity Provider (SSO)",
+    client: "BeFree",
+    type: "Enterprise authentication",
+    start: "2025-06",
+    end: "2025-09",
+    tech: [".NET Core", "React.js", "OAuth 2.0", "SAML", "OpenID Connect"],
+    description:
+      "Designed and built a Single Sign-On identity provider comparable to enterprise offerings.",
+    achievements: [
+      "Built the full stack: React.js frontend and .NET Core backend.",
+      "Implemented SAML, OAuth 2.0 and OpenID Connect.",
+      "Designed a multi-tenant architecture with isolated data per organization.",
+      "Added configurable two-factor authentication to the SSO flow.",
+      "Applied token-based authentication and encryption.",
+    ],
+  },
+  {
+    company: "bigscal",
+    title: "Kiosk Management and Auto-Update System",
+    client: ROOMMATIK,
+    type: "Offshore development",
+    start: "2025-03",
+    end: "2025-06",
+    tech: [".NET WinForms", "Desktop"],
+    description:
+      "Desktop application suite for managing and updating distributed kiosk machines across deployment environments.",
+    achievements: [
+      "Built an updater supporting IIS, Node.js and executable deployments.",
+      "Reduced manual intervention by 95% with automated updates.",
+      "Created an admin portal to control the kiosk network centrally.",
+      "Added rollback handling for a 99.9% update success rate.",
+    ],
+  },
+  {
+    company: "bigscal",
+    title: "Traveler Registration Form Management",
+    client: ROOMMATIK,
+    type: "Offshore development",
+    start: "2025-01",
+    end: "2025-03",
+    tech: [".NET Core Web API"],
+    description:
+      "Web API that automates Spain's legal traveler-registration requirements for hospitality and car rental businesses.",
+    achievements: [
+      "Automated real-time generation and transmission of registration forms.",
+      "Built an event-driven flow for reservation, cancellation and check-in events.",
+      "Implemented PDF generation with digital signing.",
+      "Stored signed forms securely for the legally required 3 years.",
+      "Designed for high-volume concurrent requests from many establishments.",
+    ],
+  },
+  {
+    company: "bigscal",
+    title: "Contract Management System",
+    client: CHENIERE,
+    type: "Offshore development",
+    start: "2024-06",
+    end: "2025-01",
+    tech: [".NET Framework 4.5.1", ".NET Core 8", "Azure DevOps"],
+    description:
+      "Contract management system for multi-million dollar cargo and commodity contracts at a Fortune 500 energy company.",
+    achievements: [
+      "Supported both third-party integrated and native contracts.",
+      "Synced data with external cargo systems, cutting manual entry by 80%.",
+      "Built automated reminders that improved adherence by 90%.",
+      "Migrated from .NET Framework 4.5.1 to .NET Core 8 for 50% better performance.",
+      "Set up Azure DevOps CI/CD, reducing deployments from hours to minutes.",
+    ],
+  },
+  {
+    company: "bigscal",
+    title: "GIFT City Power Management System",
+    client: "Gujarat International Finance Tec-City (GIFT City)",
+    type: "Government project",
+    start: "2023-06",
+    end: "2026-10",
+    tech: [".NET Core", "MySQL", "Payment Gateway", "SMS Integration"],
+    description:
+      "Power management platform for India's premier financial hub, streamlining electricity services for businesses and residents.",
+    achievements: [
+      "Merged several microservices into a single API.",
+      "Cut processing time by 40% with multi-document submission.",
+      "Automated billing with email and SMS notifications.",
+      "Integrated a payment gateway, raising collection efficiency by 35%.",
+      "Implemented role-based access for multiple user hierarchies.",
+      "Automated PDF generation for technical sanctions, monthly bills and demand estimates.",
+    ],
+  },
+];
+// ===== END DATA =====
 
-function escapeHtml(value) {
-  return String(value)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#039;");
+const MONTHS = [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec",
+];
+const esc = (s) =>
+  String(s).replace(
+    /[&<>"']/g,
+    (c) =>
+      ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;",
+      })[c],
+  );
+const parse = (s) => {
+  const [y, m] = s.split("-").map(Number);
+  return { y, m };
+};
+const fmt = (s) => {
+  if (!s) return "Present";
+  const d = parse(s);
+  return `${MONTHS[d.m - 1]} ${d.y}`;
+};
+const range = (a, b) => `${fmt(a)} \u2013 ${fmt(b)}`;
+
+function monthsBetween(a, b) {
+  const s = parse(a),
+    now = new Date();
+  const e = b ? parse(b) : { y: now.getFullYear(), m: now.getMonth() + 1 };
+  return Math.max(1, (e.y - s.y) * 12 + (e.m - s.m) + 1);
+}
+function duration(a, b) {
+  const t = monthsBetween(a, b),
+    y = Math.floor(t / 12),
+    m = t % 12;
+  return [y && `${y} yr${y > 1 ? "s" : ""}`, m && `${m} mo${m > 1 ? "s" : ""}`]
+    .filter(Boolean)
+    .join(" ");
 }
 
-function getProjectDateRange(project) {
-  return `${project.startDate} - ${project.endDate}`;
-}
-
-function renderProjects() {
-  const container = document.getElementById("projectsContainer");
-  if (!container) return;
-
-  container.innerHTML = "";
-
-  projectsData.forEach((project, index) => {
-    const dateRange = getProjectDateRange(project);
-    const card = document.createElement("article");
-    card.className = "project-card";
-    card.tabIndex = 0;
-    card.setAttribute("role", "button");
-    card.setAttribute("aria-label", `View details for ${project.title}`);
-    card.innerHTML = `
-        <div class="project-header">
-          <h3>${escapeHtml(project.title)}</h3>
-          <div class="project-meta">
-            <span>${escapeHtml(project.type)}</span>
-            <span aria-hidden="true">&bull;</span>
-            <span>${escapeHtml(dateRange)}</span>
-          </div>
-        </div>
-        <div class="project-content">
-          <div class="project-client">Client: ${escapeHtml(project.client)}</div>
-          <p class="project-desc">${escapeHtml(project.description)}</p>
-          <div class="tech-stack">
-            ${project.technologies
-              .map(
-                (tech) => `<span class="tech-tag">${escapeHtml(tech)}</span>`,
-              )
-              .join("")}
-          </div>
-          <button class="btn btn-primary" type="button">View Details</button>
-        </div>
-      `;
-
-    card.addEventListener("click", () => openModal(index));
-    card.addEventListener("keydown", (event) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        openModal(index);
-      }
-    });
-    container.appendChild(card);
-  });
-}
-
-function openModal(index) {
-  const project = projectsData[index];
-  const modal = document.getElementById("projectModal");
-  const modalContent = document.getElementById("modalContent");
-  if (!project || !modal || !modalContent) return;
-  const dateRange = getProjectDateRange(project);
-
-  modalContent.innerHTML = `
-    <h2 class="modal-title">${escapeHtml(project.title)}</h2>
-    <div class="modal-meta">
-      ${escapeHtml(project.client)} | ${escapeHtml(project.type)} | ${escapeHtml(dateRange)}
+function renderProject(p) {
+  return `<details>
+    <summary>
+      <span class="p-title">${esc(p.title)}</span>
+      <span class="p-meta">${esc(p.client)} &middot; ${esc(range(p.start, p.end))}</span>
+    </summary>
+    <div class="p-body">
+      <p>${esc(p.description)}</p>
+      <ul>${p.achievements.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
+      <div class="tags">${p.tech.map((t) => `<span>${esc(t)}</span>`).join("")}</div>
     </div>
-    <p class="modal-desc">${escapeHtml(project.description)}</p>
-    <div class="modal-section">
-      <h3>Technologies</h3>
-      <div class="tech-stack">
-        ${project.technologies
-          .map((tech) => `<span class="tech-tag">${escapeHtml(tech)}</span>`)
-          .join("")}
+  </details>`;
+}
+
+function renderExperience() {
+  const el = document.getElementById("experienceContainer");
+  if (!el) return;
+  const sorted = [...companies].sort(
+    (a, b) =>
+      Number(b.isCurrent) - Number(a.isCurrent) ||
+      b.start.localeCompare(a.start),
+  );
+  el.innerHTML = sorted
+    .map((c) => {
+      const list = projects
+        .filter((p) => p.company === c.id)
+        .sort((a, b) => b.start.localeCompare(a.start));
+      return `<article class="company">
+      <div class="company-top">
+        <h3>${esc(c.name)}${c.isCurrent ? '<span class="pill">Current</span>' : ""}</h3>
+        <span class="dates">${esc(range(c.start, c.isCurrent ? null : c.end))} &middot; ${esc(duration(c.start, c.isCurrent ? null : c.end))}</span>
       </div>
-    </div>
-    <div class="modal-section">
-      <h3>Key Achievements</h3>
-      <ul class="achievements">
-        ${project.achievements
-          .map((achievement) => `<li>${escapeHtml(achievement)}</li>`)
-          .join("")}
-      </ul>
-    </div>
-  `;
-
-  modal.style.display = "block";
-  document.body.style.overflow = "hidden";
-  modal.querySelector(".close-modal").focus();
-
-  if (
-    !prefersReducedMotion &&
-    !prefersMobilePerformance &&
-    typeof gsap !== "undefined"
-  ) {
-    gsap.fromTo(
-      ".modal-content",
-      { scale: 0.94, opacity: 0, y: 24 },
-      { scale: 1, opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
-    );
-  }
+      <p class="title">${esc(c.title)}${c.location ? `, ${esc(c.location)}` : ""}</p>
+      ${c.highlights.length ? `<ul>${c.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
+      ${list.length ? `<div class="projects"><h4>Projects (${list.length})</h4>${list.map(renderProject).join("")}</div>` : ""}
+    </article>`;
+    })
+    .join("");
 }
 
-function closeModal() {
-  const modal = document.getElementById("projectModal");
-  if (!modal) return;
-
-  modal.style.display = "none";
-  document.body.style.overflow = "";
+function experienceYears() {
+  const first = companies.map((c) => c.start).sort()[0];
+  const years = Math.floor(monthsBetween(first, null) / 6) / 2; // nearest half year, rounded down
+  return `${years}+`;
 }
 
-function calculateExperienceYears() {
-  const startYear = 2023;
-  const now = new Date();
-
-  const currentYear = now.getFullYear();
-  const currentMonth = now.getMonth() + 1;
-
-  if (currentMonth <= 5) {
-    return currentYear - startYear;
-  } else {
-    return currentYear - startYear + 0.5;
-  }
-}
-
-function setupNavigation() {
-  const nav = document.querySelector("nav");
-  const toggle = document.querySelector(".nav-toggle");
-  const links = document.querySelector(".nav-links");
-  const anchors = document.querySelectorAll(
-    '.nav-links a[href^="#"], .logo[href^="#"]',
-  );
-  const sections = [...document.querySelectorAll("section[id]")];
-
-  function closeMenu() {
-    links?.classList.remove("open");
-    toggle?.setAttribute("aria-expanded", "false");
-  }
-
-  toggle?.addEventListener("click", () => {
-    const isOpen = links?.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", String(Boolean(isOpen)));
-  });
-
-  anchors.forEach((anchor) => {
-    anchor.addEventListener("click", function (event) {
-      const target = document.querySelector(this.getAttribute("href"));
-      if (!target) return;
-
-      event.preventDefault();
-      target.scrollIntoView({
-        behavior:
-          prefersReducedMotion || prefersMobilePerformance ? "auto" : "smooth",
-        block: "start",
-      });
-      closeMenu();
-    });
-  });
-
-  let ticking = false;
-  window.addEventListener(
-    "scroll",
-    () => {
-      if (ticking) return;
-
-      ticking = true;
-      window.requestAnimationFrame(() => {
-        nav?.classList.toggle("scrolled", window.scrollY > 12);
-        ticking = false;
-      });
-    },
-    { passive: true },
-  );
-
-  const observer = new IntersectionObserver(
+function highlightNav() {
+  const links = [...document.querySelectorAll(".rail nav a")];
+  const io = new IntersectionObserver(
     (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-
-        document.querySelectorAll(".nav-links a").forEach((link) => {
-          link.classList.toggle(
-            "active",
-            link.getAttribute("href") === `#${entry.target.id}`,
-          );
-        });
-      });
+      entries.forEach(
+        (e) =>
+          e.isIntersecting &&
+          links.forEach((l) =>
+            l.classList.toggle(
+              "on",
+              l.getAttribute("href") === `#${e.target.id}`,
+            ),
+          ),
+      );
     },
-    { rootMargin: "-35% 0px -55% 0px", threshold: 0 },
+    { rootMargin: "-30% 0px -60% 0px" },
   );
-
-  sections.forEach((section) => observer.observe(section));
-}
-
-function setupAnimations() {
-  if (
-    prefersReducedMotion ||
-    prefersMobilePerformance ||
-    typeof gsap === "undefined"
-  )
-    return;
-
-  gsap.registerPlugin(ScrollTrigger);
-
-  const cursorDot = document.querySelector(".cursor-dot");
-  document.addEventListener("mousemove", (event) => {
-    gsap.to(cursorDot, {
-      x: event.clientX,
-      y: event.clientY,
-      duration: 0.18,
-      ease: "power2.out",
-    });
-  });
-
-  gsap.from(".hero h1", {
-    opacity: 0,
-    y: 80,
-    duration: 1,
-    delay: 0.18,
-    ease: "power4.out",
-  });
-
-  gsap.from(".hero h2", {
-    opacity: 0,
-    y: 36,
-    duration: 0.9,
-    delay: 0.32,
-    ease: "power3.out",
-  });
-
-  gsap.from(".hero-desc", {
-    opacity: 0,
-    y: 28,
-    duration: 0.9,
-    delay: 0.44,
-    ease: "power3.out",
-  });
-
-  gsap.from(".cta-buttons", {
-    opacity: 0,
-    y: 24,
-    duration: 0.8,
-    delay: 0.56,
-    ease: "power3.out",
-  });
-
-  gsap.to(".hero .container", {
-    yPercent: -8,
-    ease: "none",
-    scrollTrigger: {
-      trigger: ".hero",
-      start: "top top",
-      end: "bottom top",
-      scrub: true,
-    },
-  });
-
-  gsap.utils.toArray(".section-title").forEach((title) => {
-    gsap.from(title, {
-      scrollTrigger: {
-        trigger: title,
-        start: "top 82%",
-      },
-      opacity: 0,
-      y: 34,
-      duration: 0.75,
-      ease: "power3.out",
-    });
-  });
-
-  gsap.utils
-    .toArray(".skill-card, .project-card, .experience, .contact-content")
-    .forEach((item, index) => {
-      gsap.from(item, {
-        scrollTrigger: {
-          trigger: item,
-          start: "top 84%",
-        },
-        opacity: 0,
-        y: 44,
-        scale: 0.98,
-        duration: 0.75,
-        delay: (index % 3) * 0.08,
-        ease: "power3.out",
-      });
-    });
-
-  document
-    .querySelectorAll(".project-card, .skill-card, .contact-item")
-    .forEach((card) => {
-      card.addEventListener("pointermove", (event) => {
-        const rect = card.getBoundingClientRect();
-        const x = ((event.clientX - rect.left) / rect.width - 0.5) * 8;
-        const y = ((event.clientY - rect.top) / rect.height - 0.5) * -8;
-        gsap.to(card, {
-          rotateX: y,
-          rotateY: x,
-          transformPerspective: 900,
-          duration: 0.35,
-        });
-      });
-
-      card.addEventListener("pointerleave", () => {
-        gsap.to(card, { rotateX: 0, rotateY: 0, duration: 0.35 });
-      });
-    });
-}
-
-function setupModalEvents() {
-  document.querySelector(".close-modal")?.addEventListener("click", closeModal);
-
-  window.addEventListener("click", (event) => {
-    const modal = document.getElementById("projectModal");
-    if (event.target === modal) {
-      closeModal();
-    }
-  });
-
-  window.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      closeModal();
-    }
+  links.forEach((l) => {
+    const s = document.querySelector(l.getAttribute("href"));
+    s && io.observe(s);
   });
 }
 
-function initialize() {
-  renderProjects();
-
-  const experienceYears = document.getElementById("experienceYears");
-  if (experienceYears) {
-    experienceYears.textContent = `${calculateExperienceYears()}+`;
-  }
-
-  setupNavigation();
-  setupModalEvents();
-  setupAnimations();
+function renderLocation() {
+  const current = companies.find((c) => c.isCurrent);
+  const loc = current && current.location ? current.location.trim() : "";
+  const row = document.getElementById("contactLocation");
+  if (!row) return;
+  row.hidden = !loc;
+  if (loc) document.getElementById("locationText").textContent = loc;
 }
 
-initialize();
+renderExperience();
+renderLocation();
+document.getElementById("experienceYears").textContent = experienceYears();
+document.getElementById("year").textContent = new Date().getFullYear();
+highlightNav();
